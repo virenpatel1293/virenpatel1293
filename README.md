@@ -96,14 +96,14 @@
     </td>
     <td width="50%">
       <h4>🎮 After Hours — Game Dev</h4>
-      <b>REVOLUTION</b> — civilisation-building strategy game: cave-dwellers → smart city (Unity · C#) <sub>🟡 20d ago</sub><br/>
+      <b>REVOLUTION</b> — civilisation-building strategy game: cave-dwellers → smart city (Unity · C#) <sub>🟡 21d ago</sub><br/>
       <b>game-asset-mcp</b> — an AI agent that sources free models &amp; textures for my games <sub>⚪ 1mo ago</sub><br/>
       <b>Ashes of Tomorrow</b> — mobile survival game (Godot) <sub>⚪ 1mo ago</sub>
     </td>
   </tr>
 </table>
 
-<sub>🔒 Most of this lives in private &amp; organisation repos — happy to demo any of it on a call. &nbsp;·&nbsp; 🟢 pushed this week &nbsp;🟡 this month &nbsp;⚪ earlier &nbsp;🆕 new &nbsp;·&nbsp; auto-updated 2026-12-03</sub>
+<sub>🔒 Most of this lives in private &amp; organisation repos — happy to demo any of it on a call. &nbsp;·&nbsp; 🟢 pushed this week &nbsp;🟡 this month &nbsp;⚪ earlier &nbsp;🆕 new &nbsp;·&nbsp; auto-updated 2026-12-04</sub>
 <!-- MISSION-LOG:END -->
 
 <br/><br/>
