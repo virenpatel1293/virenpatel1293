@@ -78,12 +78,12 @@
     </td>
     <td width="50%">
       <h4>🤖 AI Tooling (MCP servers)</h4>
-      <b>expo-dev-mcp</b> — analyses an Expo app &amp; runs it on a simulator <sub>🟡 14d ago</sub><br/>
+      <b>expo-dev-mcp</b> — analyses an Expo app &amp; runs it on a simulator <sub>🟡 15d ago</sub><br/>
       <b>video-analyzer-mcp</b> — lets AI agents “watch” videos — ffmpeg frames, labelled by timestamp <sub>⚪ 1mo ago</sub><br/>
       <b>devwatcher-mcp</b> — per-page traffic: loops, payload sizes, timing &amp; security risks <sub>⚪ 2mo ago</sub><br/>
       <b>repoflow-mcp</b> — visualises any repo's structure &amp; flow <sub>⚪ 2mo ago</sub><br/>
       <b>github-task-tracker · google-tasks-mcp</b> — agents ↔ the team backlog <sub>⚪ 2mo ago</sub><br/>
-      <b>Session Vault</b> — browse, back up &amp; restore Claude Code chat sessions per project — fully local <sub>⚪ 2mo ago</sub>
+      <b>Session Vault</b> — browse, back up &amp; restore Claude Code chat sessions per project — fully local <sub>⚪ 3mo ago</sub>
     </td>
   </tr>
   <tr valign="top">
@@ -103,7 +103,7 @@
   </tr>
 </table>
 
-<sub>🔒 Most of this lives in private &amp; organisation repos — happy to demo any of it on a call. &nbsp;·&nbsp; 🟢 pushed this week &nbsp;🟡 this month &nbsp;⚪ earlier &nbsp;🆕 new &nbsp;·&nbsp; auto-updated 2026-12-23</sub>
+<sub>🔒 Most of this lives in private &amp; organisation repos — happy to demo any of it on a call. &nbsp;·&nbsp; 🟢 pushed this week &nbsp;🟡 this month &nbsp;⚪ earlier &nbsp;🆕 new &nbsp;·&nbsp; auto-updated 2026-12-24</sub>
 <!-- MISSION-LOG:END -->
 
 <br/><br/>
