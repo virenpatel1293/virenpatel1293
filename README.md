@@ -78,7 +78,7 @@
     </td>
     <td width="50%">
       <h4>🤖 AI Tooling (MCP servers)</h4>
-      <b>expo-dev-mcp</b> — analyses an Expo app &amp; runs it on a simulator <sub>🟡 20d ago</sub><br/>
+      <b>expo-dev-mcp</b> — analyses an Expo app &amp; runs it on a simulator <sub>🟡 21d ago</sub><br/>
       <b>video-analyzer-mcp</b> — lets AI agents “watch” videos — ffmpeg frames, labelled by timestamp <sub>⚪ 2mo ago</sub><br/>
       <b>devwatcher-mcp</b> — per-page traffic: loops, payload sizes, timing &amp; security risks <sub>⚪ 2mo ago</sub><br/>
       <b>repoflow-mcp</b> — visualises any repo's structure &amp; flow <sub>⚪ 2mo ago</sub><br/>
@@ -89,7 +89,7 @@
   <tr valign="top">
     <td width="50%">
       <h4>🛒 Product Engineering <sub>· 1 active this week</sub></h4>
-      <b>Storefront &amp; Admin</b> — Next.js + Prisma API + .NET admin for high-traffic e-commerce <sub>🟢 today</sub><br/>
+      <b>Storefront &amp; Admin</b> — Next.js + Prisma API + .NET admin for high-traffic e-commerce <sub>🟢 yesterday</sub><br/>
       <b>Party@Janvi</b> — rental-management Android app for a real party-hire business <sub>⚪ 2mo ago</sub><br/>
       <b>StockMaster</b> — Python stock &amp; market-data tooling <sub>⚪ 2mo ago</sub><br/>
       <b>face3d</b> — desktop app turning fixed-angle photos into a 3D head model <sub>⚪ 2mo ago</sub>
@@ -103,7 +103,7 @@
   </tr>
 </table>
 
-<sub>🔒 Most of this lives in private &amp; organisation repos — happy to demo any of it on a call. &nbsp;·&nbsp; 🟢 pushed this week &nbsp;🟡 this month &nbsp;⚪ earlier &nbsp;🆕 new &nbsp;·&nbsp; auto-updated 2026-12-29</sub>
+<sub>🔒 Most of this lives in private &amp; organisation repos — happy to demo any of it on a call. &nbsp;·&nbsp; 🟢 pushed this week &nbsp;🟡 this month &nbsp;⚪ earlier &nbsp;🆕 new &nbsp;·&nbsp; auto-updated 2026-12-30</sub>
 <!-- MISSION-LOG:END -->
 
 <br/><br/>
